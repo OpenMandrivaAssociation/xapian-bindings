@@ -20,6 +20,7 @@ BuildRequires:	python%{pyver}dist(sphinx)
 BuildRequires:	pkgconfig(tcl)
 BuildRequires:	pkgconfig(ruby)
 BuildRequires:	java-current-devel
+BuildRequires:	javapackages-filesystem
 
 %description
 SWIG and JNI bindings allowing Xapian to be used from various
@@ -30,6 +31,7 @@ Summary:	Files needed for developing Java applications which use Xapian
 Group:		Development/Java
 Requires:	xapian-core >= %{version}
 Requires:	java-current
+Requires:	javapackages-filesystem
 
 %description java
 This package provides the files needed for developing Java applications which
